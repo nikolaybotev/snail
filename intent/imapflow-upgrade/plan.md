@@ -60,7 +60,7 @@ The phase pull request has neither `release:minor` nor `release:major`. Squash-m
 
 ### Build notes (Phase 1)
 
-None. Build has not started.
+- **2026-11-30:** Locked **imapflow 2.12.2** (`^2.12.0` in `package.json`). `npm test` (173 tests) and `VERSION=v0.0.0-test bash scripts/build.sh` passed with no application-code edits; production already used `require('imapflow')` only.
 
 ## Publishing wait
 
